@@ -1,0 +1,49 @@
+name: erp_v3
+description: "Sistem ERP Terintegrasi - Enterprise Resource Planning Versi 3."
+publish_to: 'none'
+
+version: 1.0.1+2
+
+environment:
+  sdk: '>=3.11.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # State Management & Logic
+  flutter_bloc: ^8.1.6
+  dartz: ^0.10.1
+  
+  # Networking & Data
+  http: ^1.3.0
+  shared_preferences: ^2.3.5
+  
+  # UI Components & Utilities
+  flutter_dash: ^1.0.0
+  freezed_annotation: ^2.4.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  
+  # Code Generation
+  build_runner: ^2.4.15
+  freezed: ^2.5.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+
+  # Jika Anda memiliki font custom, aktifkan bagian ini:
+  # fonts:
+  #   - family: Montserrat
+  #     fonts:
+  #       - asset: assets/fonts/Montserrat-Regular.ttf
+  #       - asset: assets/fonts/Montserrat-Bold.ttf
+  #         weight: 700
